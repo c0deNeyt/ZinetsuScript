@@ -1,7 +1,7 @@
 *.xlsx
-SysMonitoring/SOD_EOD/Monitoring_Results.txt
-SysMonitoring/SOD_EOD/SOD_EOD_System_Monitoring.csv
-SysMonitoring/SOD_EOD/SystemMonitoring.xlsx
-SysMonitoring/SOD_EOD/ebody.html
-SysMonitoring/timeAmOrPm
+Monitoring_Results.txt
+SOD_EOD_System_Monitoring.csv
+SOD_EOD/SystemMonitoring.xlsx
+ebody.html
+timeAmOrPm
 
