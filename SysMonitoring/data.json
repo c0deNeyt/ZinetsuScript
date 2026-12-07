@@ -308,11 +308,6 @@
 					"classification": "Critical"
 				},
 				{
-					"alias": "BancsDatabaseDr",
-					"serverip": "172.16.98.2",
-					"classification": "DR"
-				},
-				{
 					"alias": "BancsWebDr",
 					"serverip": "172.16.9.165",
 					"classification": "DR"
@@ -330,11 +325,6 @@
 				{
 					"alias": "SettlementIntegrationDr",
 					"serverip": "172.16.106.7",
-					"classification": "DR"
-				},
-				{
-					"alias": "BancsSvcDr",
-					"serverip": "192.168.67.21",
 					"classification": "DR"
 				},
 				{
